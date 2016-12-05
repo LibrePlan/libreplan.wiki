@@ -1,5 +1,9 @@
 The content of this page is moved from HACKING.rst
 ***
+## Profile description
+
+***
+
 There are different compilation profiles. Check ``<profiles>``
 section in root `pom.xml` to see the different profiles (there are also some
 profiles defined in `pom.xml` of business and webapp modules).
@@ -63,8 +67,9 @@ profiles defined in `pom.xml` of business and webapp modules).
   Like for *reports* and *userguide*, it is useful deactivate this profile
   during development to save compilation time.
 
-How to use profiles
-~~~~~~~~~~~~~~~~~~~
+## How to use profiles
+
+***
 
 Profiles active by default are used always if not deactivated. In order to
 activate or deactivate a profile you should use parameter ``-P`` for Maven
