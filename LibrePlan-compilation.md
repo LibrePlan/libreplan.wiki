@@ -13,15 +13,11 @@ python-docutils make gettext cutycapt`
 
 * Use SQL sentences:
 
-     `CREATE DATABASE libreplandev;`
-
-     `CREATE DATABASE libreplandevtest;`
-
-     `CREATE USER libreplan WITH PASSWORD 'libreplan';`
-
-     `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`
-
-     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
+     `CREATE DATABASE libreplandev;`        
+     `CREATE DATABASE libreplandevtest;`                 
+     `CREATE USER libreplan WITH PASSWORD 'libreplan';`                 
+     `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`                  
+     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`                  
 
 * Download source code:
 
@@ -29,15 +25,13 @@ python-docutils make gettext cutycapt`
 
 * Compile project:
 
-    `$ cd libreplan/`
-
-    `$ mvn clean install`
+    `$ cd libreplan/`      
+    `$ mvn clean install`                   
 
 * Launch application:
 
-    `$ cd libreplan-webapp/`
-
-    `$ mvn jetty:run`
+    `$ cd libreplan-webapp/`                       
+    `$ mvn jetty:run`                          
 
 * Go to http://localhost:8080/
 
