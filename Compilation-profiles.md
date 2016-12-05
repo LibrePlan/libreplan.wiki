@@ -136,13 +136,13 @@ the project with Maven. You can use ``-DskipTests`` to avoid tests are passed
 always. Anyway, you should check that tests are not broken before sending or
 pushing a patch.
 
-::
-
-  mvn -DskipTests clean install
+  `mvn -DskipTests clean install`
 
 
-MySQL
------
+## MySQL
+
+***
+
 Strongly preferred to use 5.6+ version
 
 For MySQL users here are specific instructions.
