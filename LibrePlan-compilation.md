@@ -30,11 +30,13 @@ python-docutils make gettext cutycapt`
 * Compile project:
 
     `$ cd libreplan/`
+
     `$ mvn clean install`
 
 * Launch application:
 
     `$ cd libreplan-webapp/`
+
     `$ mvn jetty:run`
 
 * Go to http://localhost:8080/
@@ -60,8 +62,9 @@ WARNING: Use the following command in Fedora 16 or below:
 
 WARNING: Use the following commands in Fedora 16 or below:
 
-    service postgresql initdb
-    service postgresql start
+    `service postgresql initdb`
+
+    `service postgresql start`
 
 * Connect to database:
 
@@ -86,7 +89,7 @@ WARNING: Use the following commands in Fedora 16 or below:
 WARNING: These steps are only for Fedora 16 and below:
 
 * Edit '/var/lib/pgsql/data/pg_hba.conf' and replace 'ident' by 'md5'
-* Reload database configuration:`service postgresql reload
+* Reload database configuration: service postgresql reload
 
 * Download source code:
 
@@ -116,11 +119,11 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Install Maven:
 
-    cd /opt/
-    wget http://www.apache.org/dist//maven/binaries/apache-maven-3.0.5-bin.tar.gz
-    tar -xzvf apache-maven-3.0.5-bin.tar.gz
+    `cd /opt/`
+    `wget http://www.apache.org/dist//maven/binaries/apache-maven-3.0.5-bin.tar.gz`
+    `tar -xzvf apache-maven-3.0.5-bin.tar.gz`
 
-  Edit ``/etc/bash.bashrc.local`` and add the following lines:
+  Edit '/etc/bash.bashrc.local' and add the following lines:
 
     export M2_HOME=/opt/apache-maven-3.0.5
     export MVN=$M2_HOME/bin
