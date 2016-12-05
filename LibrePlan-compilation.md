@@ -299,6 +299,8 @@ Open GitBash
 
 Like CutyCapt is not packaged for all distributions here are the instructions.
 
+***
+
 Ubuntu/Debian
 ~~~~~~~~~~~~~
 
@@ -321,7 +323,9 @@ If it doesn't work. Try to do it
 * Compile:
 
     `$ cd CutyCapt`
+
     `$ qmake CutyCapt.pro`
+
     `$ make`
 
 * Install:
@@ -342,7 +346,9 @@ Fedora
 * Compile:
 
     `$ cd cutycapt/CutyCapt`
+
     `$ qmake-qt4 CutyCapt.pro`
+
     `$ make`
 
 * Install:
@@ -363,15 +369,18 @@ openSUSE
 * Compile:
 
     `$ cd cutycapt/CutyCapt`
+
     `$ qmake-qt4 CutyCapt.pro`
+
     `$ make`
 
 * Install:
 
     `cp CutyCapt /user/bin/cutycapt`
 
-LibrePlan documentation generation
-----------------------------------
+## LibrePlan documentation generation
+
+***
 
 In the doc/src folder you'll find several types of documentation
 available: technical documentation, user manual, some training documentation and training exercises.
@@ -379,8 +388,9 @@ This documentation is available in several languages.
 
 The supported outputs are HTML and PDF.
 
-Debian/Ubuntu
-~~~~~~~~~~~~~
+### Debian/Ubuntu
+
+***
 
 * Install requirements if generating HTML:
 
@@ -399,7 +409,7 @@ Debian/Ubuntu
 
     `make html`
 
-* Generate PDF::
+* Generate PDF:
 
     `make pdf`
 
