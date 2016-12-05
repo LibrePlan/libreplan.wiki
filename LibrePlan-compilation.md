@@ -62,9 +62,9 @@ WARNING: Use the following command in Fedora 16 or below:
 
 WARNING: Use the following commands in Fedora 16 or below:
 
-    `service postgresql initdb`
+`service postgresql initdb`
 
-    `service postgresql start`
+`service postgresql start`
 
 * Connect to database:
 
