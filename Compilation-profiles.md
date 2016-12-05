@@ -84,8 +84,9 @@ command. For example:
     mvn -Pprod,postgresql clean install
 
 
-Compilation options
--------------------
+## Compilation options
+
+***
 
 In LibrePlan there are two custom Maven properties, which allow you to configure
 some small bits in the project.
@@ -106,8 +107,9 @@ some small bits in the project.
   This option is set to ``false`` if you are using the development profile (the
   default one).
 
-How to set compilation options
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+## How to set compilation options
+
+***
 
 Maven properties have a default value, but you can change it using the parameter
 ``-D`` for Maven command to set the value of each option you want to modify. For
@@ -125,8 +127,9 @@ example:
 
     mvn -Ddefault.emailSendingEnabled=false clean install
 
-Tests
------
+## Tests
+
+***
 
 *LibrePlan* has a lot of JUnit test that by default are passed when you compile
 the project with Maven. You can use ``-DskipTests`` to avoid tests are passed
