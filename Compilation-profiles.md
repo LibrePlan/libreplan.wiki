@@ -1,7 +1,6 @@
 The content of this page is moved from HACKING.rst
 ***
 ## Profile description
-
 ***
 
 There are different compilation profiles. Check ``<profiles>``
@@ -67,8 +66,8 @@ profiles defined in `pom.xml` of business and webapp modules).
   Like for *reports* and *userguide*, it is useful deactivate this profile
   during development to save compilation time.
 
+***
 ## How to use profiles
-
 ***
 
 Profiles active by default are used always if not deactivated. In order to
@@ -83,9 +82,8 @@ command. For example:
 
     mvn -Pprod,postgresql clean install
 
-
+***
 ## Compilation options
-
 ***
 
 In LibrePlan there are two custom Maven properties, which allow you to configure
@@ -107,8 +105,8 @@ some small bits in the project.
   This option is set to ``false`` if you are using the development profile (the
   default one).
 
+***
 ## How to set compilation options
-
 ***
 
 Maven properties have a default value, but you can change it using the parameter
@@ -127,8 +125,8 @@ example:
 
     mvn -Ddefault.emailSendingEnabled=false clean install
 
+***
 ## Tests
-
 ***
 
 *LibrePlan* has a lot of JUnit test that by default are passed when you compile
@@ -138,9 +136,8 @@ pushing a patch.
 
   `mvn -DskipTests clean install`
 
-
+***
 ## MySQL
-
 ***
 
 Strongly preferred to use 5.6+ version
