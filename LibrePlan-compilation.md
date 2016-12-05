@@ -46,8 +46,8 @@ python-docutils make gettext gnu-free-fonts-compat`
 
 WARNING: Use the following command in Fedora 16 or below:
 
-    `yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils make gettext 
-gnu-free-fonts-compat`
+    `yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils make gettext `
+`gnu-free-fonts-compat`
 
 * Start database service:
 
@@ -56,8 +56,8 @@ gnu-free-fonts-compat`
 
 WARNING:: Use the following commands in Fedora 16 or below:
 
-                `service postgresql initdb`
-                `service postgresql start`
+    `service postgresql initdb`
+    `service postgresql start`
 
 * Connect to database:
 
@@ -71,31 +71,28 @@ WARNING:: Use the following commands in Fedora 16 or below:
     `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`
     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
 
-* Set ``postgres`` user password:
+* Set 'postgres' user password:
 
     `ALTER USER postgres WITH PASSWORD 'postgres';`
 
 WARNING: These steps are only for Fedora 16 and below:
 
-               * Edit ``/var/lib/pgsql/data/pg_hba.conf`` and replace ``ident`` by ``md5``
-
-               * Reload database configuration::
-
-                 `service postgresql reload`
+*     Edit ``/var/lib/pgsql/data/pg_hba.conf`` and replace ``ident`` by ``md5``
+*     Reload database configuration:`service postgresql reload`
 
 * Download source code:
 
-    $ git clone git://github.com/LibrePlan/libreplan.git
+    `$ git clone git://github.com/LibrePlan/libreplan.git`
 
 * Compile project:
 
-    $ cd libreplan/
-    $ mvn clean install
+    `$ cd libreplan/`
+    `$ mvn clean install`
 
 * Launch application:
 
-    $ cd libreplan-webapp/
-    $ mvn jetty:run
+    `$ cd libreplan-webapp/`
+    `$ mvn jetty:run`
 
 * Go to http://localhost:8080/
 
