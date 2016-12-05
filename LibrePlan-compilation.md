@@ -35,8 +35,9 @@ python-docutils make gettext cutycapt`
 
 * Go to http://localhost:8080/
 
-Fedora
-~~~~~~
+## Fedora
+
+***
 
 * Install requirements:
 
