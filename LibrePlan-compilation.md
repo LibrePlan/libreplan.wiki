@@ -46,19 +46,18 @@ python-docutils make gettext gnu-free-fonts-compat`
 
 WARNING: Use the following command in Fedora 16 or below:
 
-     yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils 
-     make gettext gnu-free-fonts-compat
+     `yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils
+make gettext gnu-free-fonts-compat`
 
 * Start database service:
 
-    `su - postgres -c "PGDATA=/var/lib/pgsql/data initdb"`
-    `systemctl start postgresql.service`
+    `su - postgres -c "PGDATA=/var/lib/pgsql/data initdb"`            
+    `systemctl start postgresql.service`                    
 
 WARNING: Use the following commands in Fedora 16 or below:
 
-`service postgresql initdb`
-
-`service postgresql start`
+`service postgresql initdb`             
+`service postgresql start`                           
 
 * Connect to database:
 
@@ -66,15 +65,11 @@ WARNING: Use the following commands in Fedora 16 or below:
 
 * Use SQL sentences:
 
-    `CREATE DATABASE libreplandev;`  
-
-    `CREATE DATABASE libreplandevtest;`  
-
-    `CREATE USER libreplan WITH PASSWORD 'libreplan';`  
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`  
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
+    `CREATE DATABASE libreplandev;`                
+    `CREATE DATABASE libreplandevtest;`                    
+    `CREATE USER libreplan WITH PASSWORD 'libreplan';`                     
+    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`                      
+    `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`                      
 
 * Set `postgres` user password:
 
@@ -91,15 +86,13 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Compile project:
 
-    `$ cd libreplan/`  
-
-    `$ mvn clean install`
+    `$ cd libreplan/`             
+    `$ mvn clean install`                       
 
 * Launch application:
 
-    `$ cd libreplan-webapp/`  
-
-    `$ mvn jetty:run`
+    `$ cd libreplan-webapp/`            
+    `$ mvn jetty:run`                           
 
 * Go to http://localhost:8080/
 
@@ -113,20 +106,16 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Install Maven:
 
-    `cd /opt/`
-
-    `wget http://www.apache.org/dist//maven/binaries/apache-maven-3.0.5-bin.tar.gz`
-
-    `tar -xzvf apache-maven-3.0.5-bin.tar.gz`
+    `cd /opt/`                 
+    `wget http://www.apache.org/dist//maven/binaries/apache-maven-3.0.5-bin.tar.gz`                           
+    `tar -xzvf apache-maven-3.0.5-bin.tar.gz`                          
 
   Edit `/etc/bash.bashrc.local` and add the following lines:
 
-    `export M2_HOME=/opt/apache-maven-3.0.5`
-
-    `export MVN=$M2_HOME/bin`
-
-    `export PATH=$MVN:$PATH`
-
+    `export M2_HOME=/opt/apache-maven-3.0.5`          
+    `export MVN=$M2_HOME/bin`              
+    `export PATH=$MVN:$PATH`                     
+                           
 * Start database service:
 
     `/etc/init.d/postgresql start`
@@ -137,15 +126,11 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Use SQL sentences:
 
-    `CREATE DATABASE libreplandev;`
-
-    `CREATE DATABASE libreplandevtest;`
-
-    `CREATE USER libreplan WITH PASSWORD 'libreplan';`
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
+    `CREATE DATABASE libreplandev;`               
+    `CREATE DATABASE libreplandevtest;`                        
+    `CREATE USER libreplan WITH PASSWORD 'libreplan';`                    
+    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`                   
+    `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`                  
 
 * Set `postgres` user password:
 
@@ -163,15 +148,13 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Compile project:
 
-    `$ cd libreplan/`
-
-    `$ mvn clean install`
+    `$ cd libreplan/`           
+    `$ mvn clean install`                          
 
 * Launch application:
 
-    `$ cd libreplan-webapp/`
-
-    `$ mvn jetty:run`
+    `$ cd libreplan-webapp/`                   
+    `$ mvn jetty:run`                           
 
 * Go to http://localhost:8080/
 
@@ -209,9 +192,8 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Use SQL sentences:
 
-    `CREATE USER libreplan WITH PASSWORD 'libreplan';`
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`
+    `CREATE USER libreplan WITH PASSWORD 'libreplan';`             
+    `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`                         
 
 * Download and install Git
 
@@ -230,13 +212,10 @@ WARNING: Check if latest Maven version is compatible with your JDK
 
 * Use SQL sentences:
 
-    `CREATE DATABASE libreplandev;`
-
-    `CREATE DATABASE libreplandevtest;`
-
-    `CREATE USER libreplan WITH PASSWORD 'libreplan';`
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`
+    `CREATE DATABASE libreplandev;`                          
+    `CREATE DATABASE libreplandevtest;`                          
+    `CREATE USER libreplan WITH PASSWORD 'libreplan';`                      
+    `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`                         
 
 * Create an Environment Variable JAVA_HOME
 
@@ -258,8 +237,7 @@ WARNING: Check if latest Maven version is compatible with your JDK
      `</Context>`                       
 
 * Download source code:
-Open GitBash
-    `git clone https://github.com/LibrePlan/libreplan.git`
+Open GitBash `git clone https://github.com/LibrePlan/libreplan.git`
 
 * Set JAVA_HOME environment variable:
 
@@ -271,9 +249,8 @@ Open GitBash
 
 * Compile project:
 
-    `cd libreplan`
-
-    `mvn clean install`
+    `cd libreplan`               
+    `mvn clean install`                       
 
 * Launch application:
 
@@ -295,8 +272,9 @@ Like CutyCapt is not packaged for all distributions here are the instructions.
 
 ***
 
-Ubuntu/Debian
-~~~~~~~~~~~~~
+### Ubuntu/Debian
+
+***
 
 * Install requirements:
 
@@ -316,18 +294,17 @@ If it doesn't work. Try to do it
 
 * Compile:
 
-    `$ cd CutyCapt`
-
-    `$ qmake CutyCapt.pro`
-
-    `$ make`
+    `$ cd CutyCapt`            
+    `$ qmake CutyCapt.pro`                    
+    `$ make`                  
 
 * Install:
 
     `cp CutyCapt /user/bin/cutycapt`
 
-Fedora
-~~~~~~
+### Fedora
+
+***
 
 * Install requirements:
 
@@ -339,11 +316,9 @@ Fedora
 
 * Compile:
 
-    `$ cd cutycapt/CutyCapt`
-
-    `$ qmake-qt4 CutyCapt.pro`
-
-    `$ make`
+    `$ cd cutycapt/CutyCapt`          
+    `$ qmake-qt4 CutyCapt.pro`               
+    `$ make`                 
 
 * Install:
 
@@ -362,11 +337,9 @@ openSUSE
 
 * Compile:
 
-    `$ cd cutycapt/CutyCapt`
-
-    `$ qmake-qt4 CutyCapt.pro`
-
-    `$ make`
+    `$ cd cutycapt/CutyCapt`                
+    `$ qmake-qt4 CutyCapt.pro`                      
+    `$ make`                          
 
 * Install:
 
