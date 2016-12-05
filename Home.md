@@ -1,1 +1,2 @@
-Welcome to the libreplan wiki!
+# Welcome to the libreplan wiki!
+
