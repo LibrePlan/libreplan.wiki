@@ -253,15 +253,15 @@ WARNING: Check if latest Maven version is compatible with your JDK
 * Go to (e.g. C:/Program Files/Apache Software Foundation/Tomcat 8.0/conf/Catalina/localhost/)
   and create there `libreplan.xml` file with this lines of code:
 
-    `<?xml version="1.0" encoding="UTF-8"?>`
-    `<Context antiJARLocking="true" path="">`
-        `<Resource name="jdbc/libreplan-ds" auth="Container"`
-            `type="javax.sql.DataSource"`
-            `maxActive="100" maxIdle="30" maxWait="10000"`
-            `username="libreplan" password="libreplan"`
-            `driverClassName="org.postgresql.Driver"`
-            `url="jdbc:postgresql://localhost/libreplan" />`
-    `</Context>`
+     <?xml version="1.0" encoding="UTF-8"?>
+     <Context antiJARLocking="true" path="">
+        <Resource name="jdbc/libreplan-ds" auth="Container"
+            type="javax.sql.DataSource"
+            maxActive="100" maxIdle="30" maxWait="10000"
+            username="libreplan" password="libreplan"
+            driverClassName="org.postgresql.Driver"
+            url="jdbc:postgresql://localhost/libreplan" />
+     </Context>
 
 * Download source code:
 Open GitBash
