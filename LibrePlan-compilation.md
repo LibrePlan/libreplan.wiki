@@ -82,14 +82,14 @@ WARNING: Use the following commands in Fedora 16 or below:
 
     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
 
-* Set 'postgres' user password:
+* Set `postgres` user password:
 
     `ALTER USER postgres WITH PASSWORD 'postgres';`
 
 WARNING: These steps are only for Fedora 16 and below:
 
-* Edit '/var/lib/pgsql/data/pg_hba.conf' and replace 'ident' by 'md5'
-* Reload database configuration: service postgresql reload
+* Edit `/var/lib/pgsql/data/pg_hba.conf` and replace `ident` by `md5`
+* Reload database configuration: `service postgresql reload`
 
 * Download source code:
 
