@@ -3,11 +3,11 @@ Debian/Ubuntu
 
 * Install requirements::
 
-    # apt-get install git-core maven openjdk-8-jdk postgresql postgresql-client python-docutils make gettext cutycapt
+    apt-get install git-core maven openjdk-8-jdk postgresql postgresql-client python-docutils make gettext cutycapt
 
 * Connect to database::
 
-    # su postgres -c psql
+    su postgres -c psql
 
 * Use SQL sentences::
 
@@ -38,16 +38,16 @@ Fedora
 
 * Install requirements::
 
-    # yum install git maven java-1.8.0-openjdk-devel postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat
+    yum install git maven java-1.8.0-openjdk-devel postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat
 
 .. WARNING:: Use the following command in Fedora 16 or below::
 
-               # yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat
+    yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat
 
 * Start database service::
 
-    # su - postgres -c "PGDATA=/var/lib/pgsql/data initdb"
-    # systemctl start postgresql.service
+    su - postgres -c "PGDATA=/var/lib/pgsql/data initdb"
+    systemctl start postgresql.service
 
 .. WARNING:: Use the following commands in Fedora 16 or below::
 
