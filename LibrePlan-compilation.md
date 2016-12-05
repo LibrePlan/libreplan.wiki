@@ -1,6 +1,7 @@
 The content of this page is moved from HACKING.rst.
-## Debian/Ubuntu
 
+***
+## Debian/Ubuntu
 ***
 
 * Install requirements:
@@ -36,8 +37,8 @@ python-docutils make gettext cutycapt`
 
 * Go to http://localhost:8080/
 
+***
 ## Fedora
-
 ***
 
 * Install requirements:
@@ -97,8 +98,8 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Go to http://localhost:8080/
 
+***
 ## openSUSE
-
 ***
 
 * Install requirements:
@@ -159,9 +160,8 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Go to http://localhost:8080/
 
-
+***
 ## Microsoft Windows
-
 ***
 
 * Download and install latest Java Development Kit 8uXX (JDK8uXX):
@@ -264,17 +264,14 @@ Open GitBash `git clone https://github.com/LibrePlan/libreplan.git`
 
 * Go to http://localhost:8080/
 
-
+***
 # CutyCapt compilation
-
 ***
 
 Like CutyCapt is not packaged for all distributions here are the instructions.
 
 ***
-
 ### Ubuntu/Debian
-
 ***
 
 * Install requirements:
@@ -303,8 +300,8 @@ If it doesn't work. Try to do it
 
     `cp CutyCapt /user/bin/cutycapt`
 
+***
 ### Fedora
-
 ***
 
 * Install requirements:
@@ -325,8 +322,8 @@ If it doesn't work. Try to do it
 
     `cp CutyCapt /user/bin/cutycapt`
 
+***
 ## openSUSE
-
 ***
 
 * Install requirements:
@@ -347,8 +344,8 @@ If it doesn't work. Try to do it
 
     `cp CutyCapt /user/bin/cutycapt`
 
+***
 ## LibrePlan documentation generation
-
 ***
 
 In the doc/src folder you'll find several types of documentation
