@@ -13,10 +13,14 @@ python-docutils make gettext cutycapt`
 
 * Use SQL sentences:
 
-     `CREATE DATABASE libreplandev;  `
+     `CREATE DATABASE libreplandev;`
+
      `CREATE DATABASE libreplandevtest;`
-     `CREATE USER libreplan WITH PASSWORD 'libreplan';  `
-     `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;  `
+
+     `CREATE USER libreplan WITH PASSWORD 'libreplan';`
+
+     `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`
+
      `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
 
 * Download source code:
