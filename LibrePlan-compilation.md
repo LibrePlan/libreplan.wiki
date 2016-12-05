@@ -46,8 +46,8 @@ python-docutils make gettext gnu-free-fonts-compat`
 
 WARNING: Use the following command in Fedora 16 or below:
 
-    'yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils 
-     make gettext gnu-free-fonts-compat'
+     yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils 
+     make gettext gnu-free-fonts-compat
 
 * Start database service:
 
@@ -56,8 +56,8 @@ WARNING: Use the following command in Fedora 16 or below:
 
 WARNING:: Use the following commands in Fedora 16 or below:
 
-    `service postgresql initdb`
-    `service postgresql start`
+    service postgresql initdb
+    service postgresql start
 
 * Connect to database:
 
@@ -65,10 +65,14 @@ WARNING:: Use the following commands in Fedora 16 or below:
 
 * Use SQL sentences:
 
-    `CREATE DATABASE libreplandev;`
-    `CREATE DATABASE libreplandevtest;`
-    `CREATE USER libreplan WITH PASSWORD 'libreplan';`
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`
+    `CREATE DATABASE libreplandev;`  
+
+    `CREATE DATABASE libreplandevtest;`  
+
+    `CREATE USER libreplan WITH PASSWORD 'libreplan';`  
+
+    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`  
+
     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
 
 * Set 'postgres' user password:
