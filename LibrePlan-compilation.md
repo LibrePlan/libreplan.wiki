@@ -153,7 +153,7 @@ WARNING: These steps are only for Fedora 16 and below:
 
     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
 
-* Set ``postgres`` user password:
+* Set `postgres` user password:
 
     `ALTER USER postgres WITH PASSWORD 'postgres';`
 
@@ -170,18 +170,21 @@ WARNING: These steps are only for Fedora 16 and below:
 * Compile project:
 
     `$ cd libreplan/`
+
     `$ mvn clean install`
 
 * Launch application:
 
-    $ cd libreplan-webapp/
-    $ mvn jetty:run
+    `$ cd libreplan-webapp/`
+
+    `$ mvn jetty:run`
 
 * Go to http://localhost:8080/
 
 
-Microsoft Windows
-~~~~~~~~~~~~~~~~~
+## Microsoft Windows
+
+***
 
 * Download and install latest Java Development Kit 8uXX (JDK8uXX):
 
@@ -210,6 +213,7 @@ Microsoft Windows
 * Use SQL sentences:
 
     `CREATE USER libreplan WITH PASSWORD 'libreplan';`
+
     `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`
 
 * Download and install Git
@@ -227,13 +231,16 @@ WARNING:
 * Connect to database:
 
     Go to PostgreSQL bin folder and command window from here
-    psql -U postgres
+    `psql -U postgres`
 
 * Use SQL sentences:
 
     `CREATE DATABASE libreplandev;`
+
     `CREATE DATABASE libreplandevtest;`
+
     `CREATE USER libreplan WITH PASSWORD 'libreplan';`
+
     `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`
 
 * Create an Environment Variable JAVA_HOME
@@ -243,10 +250,9 @@ WARNING:
 * Configure Apache Tomcat Server
 
 * Go to (e.g. C:/Program Files/Apache Software Foundation/Tomcat 8.0/conf/Catalina/localhost/)
-  and create there libreplan.xml file with this lines of code::
+  and create there libreplan.xml file with this lines of code:
 
     `<?xml version="1.0" encoding="UTF-8"?>`
-
     `<Context antiJARLocking="true" path="">`
         `<Resource name="jdbc/libreplan-ds" auth="Container"`
             `type="javax.sql.DataSource"`
@@ -255,8 +261,6 @@ WARNING:
             `driverClassName="org.postgresql.Driver"`
             `url="jdbc:postgresql://localhost/libreplan" />`
     `</Context>`
-
-=======
 
 * Download source code:
 
