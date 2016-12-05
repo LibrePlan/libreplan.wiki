@@ -324,8 +324,9 @@ If it doesn't work. Try to do it
 
     `cp CutyCapt /user/bin/cutycapt`
 
-openSUSE
-~~~~~~~~
+## openSUSE
+
+***
 
 * Install requirements:
 
