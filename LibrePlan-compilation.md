@@ -202,8 +202,11 @@ WARNING: These steps are only for Fedora 16 and below:
 * Set up JDBC41 PostgreSQL Driver:
 
     Download latest driver: https://jdbc.postgresql.org/download.html
+
     Copy downloaded *.jar file to JRE location: (e.g. C:\Program Files\Java\jre8\lib\ext)
+
     Copy downloaded *.jar file to JAVA_HOME location: (e.g. C:\Program Files\Java\jdk1.8.0_111\jre\lib\ext)
+
     Put downloaded *.jar file to Tomcat lib location: (e.g. C:\Program Files\Apache Software Foundation\Tomcat 8.0\lib)
 
 * Create database:
@@ -224,9 +227,7 @@ WARNING: These steps are only for Fedora 16 and below:
 
     https://maven.apache.org/download.cgi
 
-WARNING:
-
-    Check if latest Maven version is compatible with your JDK
+WARNING: Check if latest Maven version is compatible with your JDK
 
 * Connect to database:
 
@@ -250,7 +251,7 @@ WARNING:
 * Configure Apache Tomcat Server
 
 * Go to (e.g. C:/Program Files/Apache Software Foundation/Tomcat 8.0/conf/Catalina/localhost/)
-  and create there libreplan.xml file with this lines of code:
+  and create there `libreplan.xml` file with this lines of code:
 
     `<?xml version="1.0" encoding="UTF-8"?>`
     `<Context antiJARLocking="true" path="">`
@@ -263,9 +264,8 @@ WARNING:
     `</Context>`
 
 * Download source code:
-
-    Open GitBash
-    git clone https://github.com/LibrePlan/libreplan.git
+Open GitBash
+    `git clone https://github.com/LibrePlan/libreplan.git`
 
 * Set JAVA_HOME environment variable:
 
@@ -278,6 +278,7 @@ WARNING:
 * Compile project:
 
     `cd libreplan`
+
     `mvn clean install`
 
 * Launch application:
@@ -292,8 +293,9 @@ WARNING:
 * Go to http://localhost:8080/
 
 
-CutyCapt compilation
---------------------
+# CutyCapt compilation
+
+***
 
 Like CutyCapt is not packaged for all distributions here are the instructions.
 
