@@ -38,11 +38,11 @@ Fedora
 
 * Install requirements::
 
-    yum install git maven java-1.8.0-openjdk-devel postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat
+    `yum install git maven java-1.8.0-openjdk-devel postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat`
 
-.. WARNING:: Use the following command in Fedora 16 or below::
+**WARNING**: Use the following command in Fedora 16 or below::
 
-    yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat
+    `yum install git maven java-1.8.0-openjdk postgresql postgresql-server python-docutils make gettext gnu-free-fonts-compat`
 
 * Start database service::
 
