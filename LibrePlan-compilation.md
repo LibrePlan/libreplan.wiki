@@ -120,18 +120,22 @@ WARNING: These steps are only for Fedora 16 and below:
 * Install Maven:
 
     `cd /opt/`
+
     `wget http://www.apache.org/dist//maven/binaries/apache-maven-3.0.5-bin.tar.gz`
+
     `tar -xzvf apache-maven-3.0.5-bin.tar.gz`
 
-  Edit '/etc/bash.bashrc.local' and add the following lines:
+  Edit `/etc/bash.bashrc.local` and add the following lines:
 
-    export M2_HOME=/opt/apache-maven-3.0.5
-    export MVN=$M2_HOME/bin
-    export PATH=$MVN:$PATH
+    `export M2_HOME=/opt/apache-maven-3.0.5`
+
+    `export MVN=$M2_HOME/bin`
+
+    `export PATH=$MVN:$PATH`
 
 * Start database service:
 
-    /etc/init.d/postgresql start
+    `/etc/init.d/postgresql start`
 
 * Connect to database:
 
@@ -140,20 +144,24 @@ WARNING: These steps are only for Fedora 16 and below:
 * Use SQL sentences:
 
     `CREATE DATABASE libreplandev;`
+
     `CREATE DATABASE libreplandevtest;`
+
     `CREATE USER libreplan WITH PASSWORD 'libreplan';`
+
     `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`
+
     `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
 
 * Set ``postgres`` user password:
 
     `ALTER USER postgres WITH PASSWORD 'postgres';`
 
-* Edit ``/var/lib/pgsql/data/pg_hba.conf`` and replace ``ident`` by ``md5``
+* Edit `/var/lib/pgsql/data/pg_hba.conf` and replace `ident` by `md5`
 
 * Restart database service:
 
-    /etc/init.d/postgresql restart
+    `/etc/init.d/postgresql restart`
 
 * Download source code:
 
