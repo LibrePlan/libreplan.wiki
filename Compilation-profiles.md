@@ -144,7 +144,7 @@ Strongly preferred to use 5.6+ version
 
 For MySQL users here are specific instructions.
 
-* SQL sentences to create database::
+* SQL sentences to create database:
 
     `CREATE DATABASE libreplandev;`              
     `CREATE DATABASE libreplandevtest;`                   
@@ -152,11 +152,11 @@ For MySQL users here are specific instructions.
     `GRANT ALL PRIVILEGES ON libreplandev.* TO 'libreplan'@'localhost' WITH GRANT OPTION;`                 
     `GRANT ALL PRIVILEGES ON libreplandevtest.* TO 'libreplan'@'localhost' WITH GRANT OPTION;`               
 
-* Compile project::
+* Compile project:
 
     `$ mvn -Pdev,mysql clean install`
 
-* Launch application::
+* Launch application:
 
     `$ cd libreplan-webapp/`               
     `$ mvn -Pdev,mysql jetty:run`                        
