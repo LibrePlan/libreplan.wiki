@@ -81,8 +81,8 @@ WARNING:: Use the following commands in Fedora 16 or below:
 
 WARNING: These steps are only for Fedora 16 and below:
 
-*     Edit ``/var/lib/pgsql/data/pg_hba.conf`` and replace ``ident`` by ``md5``
-*     Reload database configuration:`service postgresql reload`
+* Edit '/var/lib/pgsql/data/pg_hba.conf' and replace 'ident' by 'md5'
+* Reload database configuration:`service postgresql reload
 
 * Download source code:
 
@@ -90,18 +90,21 @@ WARNING: These steps are only for Fedora 16 and below:
 
 * Compile project:
 
-    `$ cd libreplan/`
+    `$ cd libreplan/`  
+
     `$ mvn clean install`
 
 * Launch application:
 
-    `$ cd libreplan-webapp/`
+    `$ cd libreplan-webapp/`  
+
     `$ mvn jetty:run`
 
 * Go to http://localhost:8080/
 
-openSUSE
-~~~~~~~~
+## openSUSE
+
+***
 
 * Install requirements:
 
