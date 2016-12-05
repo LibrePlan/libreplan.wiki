@@ -13,15 +13,11 @@ python-docutils make gettext cutycapt`
 
 * Use SQL sentences:
 
-    `CREATE DATABASE libreplandev;`  
-
-    `CREATE DATABASE libreplandevtest;`  
-
-    `CREATE USER libreplan WITH PASSWORD 'libreplan';`  
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;`  
-
-    `GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;`
+     CREATE DATABASE libreplandev;  
+     CREATE DATABASE libreplandevtest;
+     CREATE USER libreplan WITH PASSWORD 'libreplan';  
+     GRANT ALL PRIVILEGES ON DATABASE libreplandev TO libreplan;  
+     GRANT ALL PRIVILEGES ON DATABASE libreplandevtest TO libreplan;
 
 * Download source code:
 
@@ -58,7 +54,7 @@ WARNING: Use the following command in Fedora 16 or below:
     `su - postgres -c "PGDATA=/var/lib/pgsql/data initdb"`
     `systemctl start postgresql.service`
 
-WARNING:: Use the following commands in Fedora 16 or below:
+WARNING: Use the following commands in Fedora 16 or below:
 
     service postgresql initdb
     service postgresql start
