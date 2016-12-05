@@ -1,5 +1,6 @@
-Debian/Ubuntu
-~~~~~~~~~~~~~
+## Debian/Ubuntu
+
+***
 
 * Install requirements:
 
