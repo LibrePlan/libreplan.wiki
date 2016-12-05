@@ -1,3 +1,4 @@
+The content of this page is moved from HACKING.rst.
 ## Debian/Ubuntu
 
 ***
