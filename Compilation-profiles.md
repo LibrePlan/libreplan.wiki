@@ -74,13 +74,13 @@ Profiles active by default are used always if not deactivated. In order to
 activate or deactivate a profile you should use parameter ``-P`` for Maven
 command. For example:
 
-* Deactivate *reports*, *userguide* and *i18n* to save compilation time::
+* Deactivate *reports*, *userguide* and *i18n* to save compilation time:
 
-    mvn -P-reports,-userguide,-i18n clean install
+   ` mvn -P-reports,-userguide,-i18n clean install`
 
-* Use production environment::
+* Use production environment:
 
-    mvn -Pprod,postgresql clean install
+    `mvn -Pprod,postgresql clean install`
 
 ***
 ## Compilation options
@@ -113,17 +113,17 @@ Maven properties have a default value, but you can change it using the parameter
 ``-D`` for Maven command to set the value of each option you want to modify. For
 example:
 
-* Set *default.passwordsControl* to ``false``::
+* Set *default.passwordsControl* to ``false``:
 
-    mvn -Ddefault.passwordsControl=false clean install
+    `mvn -Ddefault.passwordsControl=false clean install`
 
-* Set *default.passwordsControl* and *default.exampleUsersDisabled* to false::
+* Set *default.passwordsControl* and *default.exampleUsersDisabled* to false:
 
-    mvn -Ddefault.passwordsControl=false -Ddefault.exampleUsersDisabled=false clean install
+    `mvn -Ddefault.passwordsControl=false -Ddefault.exampleUsersDisabled=false clean install`
 
-* Set *default.emailSendingEnabled* to false::
+* Set *default.emailSendingEnabled* to false:
 
-    mvn -Ddefault.emailSendingEnabled=false clean install
+    `mvn -Ddefault.emailSendingEnabled=false clean install`
 
 ***
 ## Tests
@@ -146,18 +146,18 @@ For MySQL users here are specific instructions.
 
 * SQL sentences to create database::
 
-    CREATE DATABASE libreplandev;
-    CREATE DATABASE libreplandevtest;
-    CREATE USER 'libreplan'@'localhost' IDENTIFIED BY 'libreplan';
-    GRANT ALL PRIVILEGES ON libreplandev.* TO 'libreplan'@'localhost' WITH GRANT OPTION;
-    GRANT ALL PRIVILEGES ON libreplandevtest.* TO 'libreplan'@'localhost' WITH GRANT OPTION;
+    `CREATE DATABASE libreplandev;`              
+    `CREATE DATABASE libreplandevtest;`                   
+    `CREATE USER 'libreplan'@'localhost' IDENTIFIED BY 'libreplan';`                      
+    `GRANT ALL PRIVILEGES ON libreplandev.* TO 'libreplan'@'localhost' WITH GRANT OPTION;`                 
+    `GRANT ALL PRIVILEGES ON libreplandevtest.* TO 'libreplan'@'localhost' WITH GRANT OPTION;`               
 
 * Compile project::
 
-    $ mvn -Pdev,mysql clean install
+    `$ mvn -Pdev,mysql clean install`
 
 * Launch application::
 
-    $ cd libreplan-webapp/
-    $ mvn -Pdev,mysql jetty:run
+    `$ cd libreplan-webapp/`               
+    `$ mvn -Pdev,mysql jetty:run`                        
 
