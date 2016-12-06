@@ -233,7 +233,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 ***
 
-Develop LibrePlan in Eclipse using MySQL
+## Develop LibrePlan in Eclipse using MySQL
 
 * This tutorial works properly with PostgreSQL, but if you want to develop
   LibrePlan using MySQL you have to do 2 small changes:
