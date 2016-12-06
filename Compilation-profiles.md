@@ -1,5 +1,4 @@
 ## Profile description
-***
 
 There are different compilation profiles. Check ``<profiles>``
 section in root `pom.xml` to see the different profiles (there are also some
@@ -66,7 +65,6 @@ profiles defined in `pom.xml` of business and webapp modules).
 
 ***
 ## How to use profiles
-***
 
 Profiles active by default are used always if not deactivated. In order to
 activate or deactivate a profile you should use parameter ``-P`` for Maven
@@ -82,7 +80,6 @@ command. For example:
 
 ***
 ## Compilation options
-***
 
 In LibrePlan there are two custom Maven properties, which allow you to configure
 some small bits in the project.
@@ -105,7 +102,6 @@ some small bits in the project.
 
 ***
 ## How to set compilation options
-***
 
 Maven properties have a default value, but you can change it using the parameter
 ``-D`` for Maven command to set the value of each option you want to modify. For
@@ -125,7 +121,6 @@ example:
 
 ***
 ## Tests
-***
 
 *LibrePlan* has a lot of JUnit test that by default are passed when you compile
 the project with Maven. You can use ``-DskipTests`` to avoid tests are passed
@@ -136,7 +131,6 @@ pushing a patch.
 
 ***
 ## MySQL
-***
 
 Strongly preferred to use 5.6+ version
 
