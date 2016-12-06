@@ -2,7 +2,7 @@
 
 ## Download LibrePlan source code
 
-You need to download LibrePlan_ source code to start hacking on it. You have two options:
+You need to download LibrePlan source code to start hacking on it. You have two options:
 
 a) Clone Git repository (recommended):
 
