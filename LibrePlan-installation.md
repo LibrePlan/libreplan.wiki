@@ -49,3 +49,67 @@ WARNING: If you have problems with printing support review the section `Fix
 printing in Debian Squeeze`.
 
 WARNING: If you have memory problems review the section `Fix memory errors`.
+
+***
+
+## Fedora, CentOS and openSUSE OBS (openSUSE Build Service)
+
+Instructions depending on the distribution:
+
+* Fedora 23:
+
+    `# cd /etc/yum.repos.d`                
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/Fedora_23/home:jsuarezr:LibrePlan.repo`               
+    `# yum install libreplan`         
+ 
+  Follow the instructions in /usr/share/doc/libreplan-1.4.1/README.Fedora afterwards.
+
+* Fedora 22:
+
+    `# cd /etc/yum.repos.d`      
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/Fedora_22/home:jsuarezr:LibrePlan.repo`      
+    `# yum install libreplan`                        
+
+  Follow the instructions in /usr/share/doc/libreplan-1.4.1/README.Fedora afterwards.
+
+* CentOS 7:
+
+    `# cd /etc/yum.repos.d`                      
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/CentOS_7/home:jsuarezr:LibrePlan.repo`                                 
+    `# yum install libreplan`                               
+
+* CentOS 6:
+
+    `# cd /etc/yum.repos.d`               
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/CentOS_CentOS-6/home:jsuarezr:LibrePlan.repo`                        
+    `# yum install libreplan`                    
+
+* openSUSE Leap_42.1:
+
+    `# cd /etc/zypp/repos.d`                                   
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/openSUSE_Leap_42.1/home:jsuarezr:LibrePlan.repo`                      
+    `# zypper ref`                        
+    `# zypper install libreplan`                       
+
+* openSUSE Factory:
+
+    `# cd /etc/zypp/repos.d`                
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/openSUSE_Factory/home:jsuarezr:LibrePlan.repo`                         
+    `# zypper ref`                            
+    `# zypper install libreplan`                          
+
+* openSUSE 13.2:
+
+    `# cd /etc/zypp/repos.d`                          
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/openSUSE_13.2/home:jsuarezr:LibrePlan.repo`                          
+    `# zypper ref`                  
+    `# zypper install libreplan`                  
+
+* openSUSE 13.1:
+
+    `# cd /etc/zypp/repos.d`            
+    `# wget download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/openSUSE_13.1/home:jsuarezr:LibrePlan.repo`                         
+    `# zypper ref`                
+    `# zypper install libreplan`                        
+
+WARNING: If you have memory problems review the section `Fix memory errors`.
