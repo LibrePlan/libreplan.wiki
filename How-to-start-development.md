@@ -28,7 +28,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 * Then leave all as default
 
-* Then select profiles: `dev` and for PostgreSQL `users - postgresql` / `Mysql users - mysql`
+* Then select profiles: `dev` and for PostgreSQL `users - postgresql` / Mysql `users - mysql`
 
 * Then leave all by default
 
