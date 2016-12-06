@@ -108,9 +108,9 @@ services to import and export data.
 
   Used by CutyCapt for printing
 
-See ``INSTALL`` file for installation instructions.
+See [this link](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation) for installation instructions.
 
-See ``HACKING`` file for compilation requirements and instructions.
+See [this link](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-compilation) and [this link](https://github.com/LibrePlan/libreplan/wiki/Compilation-requirements) file for compilation requirements and instructions.
 
 
 ***
