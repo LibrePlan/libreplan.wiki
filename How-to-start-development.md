@@ -141,6 +141,8 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 * Click `Next` to install plugin
 
+![Instal Eclipse Maven plugin (m2e)](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-m2e.png?raw=true)
+
 * Accept license agreements and click `Finish`
 
 * Restart Eclipse once plugin installation has finished
@@ -153,9 +155,13 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 * Select as import source `Maven` -> `Exising Maven Projects` and click `Next`
 
+![Import LibrePlan as Maven project](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-import-maven.png?raw=true)
+
 * Set as `Root Directory` the path where you downloaded LibrePlan source code
 
 * Then mark all projects and click `Finish`
+
+![Import LibrePlan from existent path](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-poms.png?raw=true)
 
 * It is recommended to close ``libreplan`` project (right click over the project
   and choose `Close`)
@@ -182,6 +188,8 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
     * Update Snapshots
     * Skip Tests
 
+    ![Configure how to run LibrePlan in Eclipse](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-run-configurations.png?raw=true)
+
 * Click `Run` and application will be available at http://localhost:8080/libreplan-webapp/
 
 ***
@@ -197,6 +205,8 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
   * Look for `Maven` and set `Active Maven Profiles`:
     ``-userguide,-reports,-i18n``
 
+![Project properties window](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-maven-profiles.png?raw=true)
+
 ***
 
 ## Configure Eclipse to follow coding style guidelines
@@ -206,7 +216,11 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 * Look for the different options to use always spaces instead of tabs and use 4
   spaces size for indentation
 
+![Eclipse Preferences window](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-preferences-tab.png?raw=true)
+
 * Create new profile to follow the coding style guidelines
+
+![New profile based on Eclipse default one](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-eclipse-profile.png?raw=true)
 
 * Configure `Save Actions` marking the following options:
 
@@ -215,6 +229,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
   * Format edited lines
   * Organize imports
 
+![Save Actions configuration](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-preferences-save-actions.png?raw=true)
 
 ***
 
