@@ -23,7 +23,7 @@ TIP: If you do not have `add-apt-repository` command, you will need to install
   `software-properties-common` package before running the previous commands.
   You can do it with the following line: `sudo apt-get install software-properties-common`
 
-WARNING: If you have memory problems review the section `Fix memory errors`
+WARNING: If you have memory problems review the section [Fix memory errors](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation#fix-memory-errors)
 
 ***
 ## Debian packages
@@ -45,10 +45,9 @@ Instructions:
 
     `# apt-get install -f`
 
-WARNING: If you have problems with printing support review the section `Fix
-printing in Debian Squeeze`.
+WARNING: If you have problems with printing support review the section [Fix printing in Debian Squeeze](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation#fix-printing-in-debian-squeeze).
 
-WARNING: If you have memory problems review the section `Fix memory errors`.
+WARNING: If you have memory` problems review the section [Fix memory errors](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation#fix-memory-errors).
 
 ***
 
@@ -112,7 +111,7 @@ Instructions depending on the distribution:
     `# zypper ref`                
     `# zypper install libreplan`                        
 
-WARNING: If you have memory problems review the section `Fix memory errors`.
+WARNING: If you have memory problems review the section [Fix memory errors](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation#fix-memory-errors).
 
 
 ***
@@ -129,7 +128,7 @@ http://download.opensuse.org/repositories/home:/jsuarezr:/LibrePlan/
 
 Follow the instructions in the corresponding README file to finish the installation.
 
-WARNING: If you have memory problems review the section `Fix memory errors`.
+WARNING: If you have memory problems review the section [Fix memory errors](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation#fix-memory-errors).
 
 ***
 
@@ -224,8 +223,7 @@ NOTE: For Tomcat 6, this is the ``/etc/tomcat6/policy.d/03catalina.policy``.
 
 * Go to http://localhost:8080/libreplan/
 
-WARNING: If you have problems with printing support review the last section `Fix
-printing in Debian Squeeze`.
+WARNING: If you have problems with printing support review the last section [Fix printing in Debian Squeeze](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation#fix-printing-in-debian-squeeze).
 
 ***
 
