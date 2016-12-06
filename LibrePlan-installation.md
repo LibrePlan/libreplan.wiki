@@ -348,7 +348,7 @@ NOTE: In JDK folder there is JRE folder
     `ON ALL TABLES IN SCHEMA public`                    
     `TO libreplan;`                       
 
-* Restore PostgreSQL / MySQL dump:
+* Restore PostgreSQL / MySQL dump
 
 * Create an Environment Variable JRE_HOME: You need to set it to your JRE installed directory
 
@@ -375,3 +375,98 @@ If you will face `SKIP_IDENTIFIER_CHECK` error, refer to this
  [link.]( http://stackoverflow.com/questions/24546304/how-to-skip-java-reserve-keyword-identifier-check-in-tomcat)
 
 * Go to http://localhost:8080/libreplan
+
+***
+## Logs
+
+Since *LibrePlan 1.1.1* log system is configured automatically creating a new
+folder under ``/var/log/tomcat6/`` with ``.war`` name. For example:
+``/var/log/tomcat6/libreplan/``.
+
+Inside this new directory there will be two files (``libreplan.log`` and
+``libreplan-error.log``) that will be rotated every day.
+
+***
+## Configure log directory
+
+Anyway if you want to set manually LibrePlan log path you will have to
+configure ``JAVA_OPTS`` variable in your server. This variable is configured in
+different files depending on the distribution:
+
+* Debian or Ubuntu: ``/etc/default/tomcat6``
+* Fedora or openSUSE: ``/etc/tomcat6/tomcat6.conf``
+
+Where you will need to add the next line to configure LibrePlan log directory:
+
+  `JAVA_OPTS="${JAVA_OPTS} -Dlibreplan-log-directory=/my/path/to/libreplan/log/"`
+
+WARNING:You have to be sure that the user running Tomcat (usually ``tomcat6``) has
+permissions to write in the specified directory.
+
+***
+## Fix printing in Debian Squeeze
+
+Since LibrePlan 1.2 printing support is not working properly in Debian Squeeze.
+To fix this issue, basically, you have to get a newer version of CutyCapt and
+WebKit dependencies from Debian testing.
+
+Instructions:
+
+* Make sure stable remains the default distribution to pull packages from:
+
+    `echo 'APT::Default-Release "stable";' >> /etc/apt/apt.conf`
+
+* Add a new repository to make testing packages available to ``apt-get``:
+
+    `echo "deb http://ftp.debian.org/debian testing main" >> /etc/apt/sources.list`
+
+* Refresh package index:
+
+    `apt-get update`
+
+* Fetch and install ``cutycapt`` (and its dependencies) from testing:
+
+    `apt-get -t testing install cutycapt`
+
+***
+
+## Fix memory errors
+
+With the default parameters of Tomcat in the different distributions you could
+have problems with Java memory.
+
+After a while using LibrePlan you could see that some windows do not work and
+the log shows a ``java.lang.OutOfMemoryError`` exception.
+
+This exception could be caused because of two different issues:
+
+* Heap space:
+
+    `java.lang.OutOfMemoryError: Java heap space`
+
+* PermGemp space (Permanent Generation, reflective data for the JVM):
+
+    `java.lang.OutOfMemoryError: PermGen space`
+
+In order to avoid this problem you need to configure properly ``JAVA_OPTS``
+variable in your server. This is configured in different files depending on the
+distribution:
+
+* Debian or Ubuntu: ``/etc/default/tomcat6``          
+* Fedora or openSUSE: ``/etc/tomcat6/tomcat6.conf``                 
+
+The next lines show a possible configuration to fix the memory errors (the exact
+values depends on the server features):
+
+    `JAVA_OPTS="-Xms512m -Xmx1024m -XX:PermSize=256m -XX:MaxPermSize=512m"`           
+    `JAVA_OPTS="${JAVA_OPTS} -server -Djava.awt.headless=true"`                   
+
+Where the different parameters have the following meaning:
+
+* ``-Xms``: Initial size of the Java heap
+* ``-Xmx``: Maximum size of the Java heap
+* ``-XX:PermSize``: Initial size of PermGen
+* ``-XX:MaxPermSize``: Maximum size of PermGen
+
+NOTE: Take into account that size of `PermGen` is additional to heap size.
+Since `JDK8(b75)` you will not see `java.lang.OutOfMemoryError: PermGen space`.
