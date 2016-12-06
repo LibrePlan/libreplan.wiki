@@ -316,76 +316,62 @@ your log files something like that: `JDBCExceptionReporter  - ERROR: permission 
 
 ## Microsoft Windows
 
-* Download and install latest Java Runtime Environment 7uXX (JRE7uXX):
+* Download and install latest Java Runtime Environment 7uXX (JRE7uXX): [link](http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html)
 
-    http://www.oracle.com/technetwork/java/javase/downloads/jre7-downloads-1880261.html
+* Download and install latest PostgreSQL database: [link](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 
-* Download and install latest PostgreSQL database::
+* Download and install Apache Tomcat 6: [link](http://tomcat.apache.org/download-60.cgi)
 
-    # http://www.enterprisedb.com/products-services-training/pgdownload#windows
+NOTE: In JDK folder there is JRE folder
 
-* Download and install Apache Tomcat 6::
+* Set up JDBC41 PostgreSQL Driver:
 
-    # http://tomcat.apache.org/download-60.cgi
+    * Download latest driver [here](https://jdbc.postgresql.org/download.html)
+    * Copy downloaded `*.jar` file to JRE location: (e.g. `C:\Program Files\Java\jre7\lib\ext`)
 
-.. NOTE::
+* Download latest ``.war`` file from SourceForge.net (for PostgreSQL) and rename it to libreplan.war:
 
-    In JDK folder there is JRE folder
+    * The link is [here](http://sourceforge.net/projects/libreplan/files/LibrePlan/)
 
-* Set up JDBC41 PostgreSQL Driver::
+* Create database:
 
-    # Download latest driver: https://jdbc.postgresql.org/download.html
-    # Copy downloaded *.jar file to JRE location: (e.g. C:\Program Files\Java\jre7\lib\ext)
+    `CREATE DATABASE libreplan;`
 
-* Download latest ``.war`` file from SourceForge.net (for PostgreSQL) and rename it to libreplan.war::
+* Use SQL sentences:
 
-   # http://sourceforge.net/projects/libreplan/files/LibrePlan/
+    `CREATE USER libreplan WITH PASSWORD 'libreplan';`            
+    `GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;`                   
+    `REVOKE ALL`                  
+    `ON ALL TABLES IN SCHEMA public`                  
+    `FROM PUBLIC;`                    
+    `GRANT SELECT, INSERT, UPDATE, DELETE`                 
+    `ON ALL TABLES IN SCHEMA public`                    
+    `TO libreplan;`                       
 
-* Create database::
+* Restore PostgreSQL / MySQL dump:
 
-    CREATE DATABASE libreplan;
-
-* Use SQL sentences::
-
-    CREATE USER libreplan WITH PASSWORD 'libreplan';
-    GRANT ALL PRIVILEGES ON DATABASE libreplan TO libreplan;
-
-    REVOKE ALL
-    ON ALL TABLES IN SCHEMA public
-    FROM PUBLIC;
-    GRANT SELECT, INSERT, UPDATE, DELETE
-    ON ALL TABLES IN SCHEMA public
-    TO libreplan;
-
-* Restore PostgreSQL / MySQL dump::
-
-* Create an Environment Variable JRE_HOME
-
-# You need to set it to your JRE installed directory
+* Create an Environment Variable JRE_HOME: You need to set it to your JRE installed directory
 
 * Configure Apache Tomcat Server
 
-* Put libreplan.war file to Apache Tomcat webapps folder (e.g. C:/Program Files/Apache Software Foundation/Tomcat 6.0/webapps/)
+* Put libreplan.war file to Apache Tomcat webapps folder (e.g. `C:/Program Files/Apache Software Foundation/Tomcat 6.0/webapps/`)
 
-* Go to localhost folder (e.g. C:/Program Files/Apache Software Foundation/Tomcat 6.0/conf/Catalina/localhost/)
-  and create there libreplan.xml file with this lines of code::
+* Go to localhost folder (e.g. `C:/Program Files/Apache Software Foundation/Tomcat 6.0/conf/Catalina/localhost/`)
+  and create there libreplan.xml file with this lines of code:
 
-    <?xml version="1.0" encoding="UTF-8"?>
+    `<?xml version="1.0" encoding="UTF-8"?>`               
+    `<Context antiJARLocking="true" path="">`                      
+        `<Resource name="jdbc/libreplan-ds" auth="Container"`                   
+            `type="javax.sql.DataSource"`                       
+            `maxActive="100" maxIdle="30" maxWait="10000"`                  
+            `username="libreplan" password="libreplan"`                   
+            `driverClassName="org.postgresql.Driver"`                  
+            `url="jdbc:postgresql://localhost/libreplan" />`                         
+    `</Context>`                            
 
-    <Context antiJARLocking="true" path="">
-        <Resource name="jdbc/libreplan-ds" auth="Container"
-            type="javax.sql.DataSource"
-            maxActive="100" maxIdle="30" maxWait="10000"
-            username="libreplan" password="libreplan"
-            driverClassName="org.postgresql.Driver"
-            url="jdbc:postgresql://localhost/libreplan" />
-    </Context>
+* Start Apache Tomcat server: Example location: `C:/Program Files/Apache Software Foundation/Tomcat 6.0/bin/Tomcat6.exe`
 
-* Start Apache Tomcat server
-
-    # Example location: C:/Program Files/Apache Software Foundation/Tomcat 6.0/bin/Tomcat6.exe
-
-If you will face SKIP_IDENTIFIER_CHECK error, refer to:
-  http://stackoverflow.com/questions/24546304/how-to-skip-java-reserve-keyword-identifier-check-in-tomcat
+If you will face `SKIP_IDENTIFIER_CHECK` error, refer to this 
+ [link.]( http://stackoverflow.com/questions/24546304/how-to-skip-java-reserve-keyword-identifier-check-in-tomcat)
 
 * Go to http://localhost:8080/libreplan
