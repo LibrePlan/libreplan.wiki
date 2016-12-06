@@ -103,6 +103,8 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 * Download Eclipse IDE for `Java EE Developers` for your architecture
 
+![Eclipse downloads webpage](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-download-eclipse.png?raw=true)
+
 ***
 
 ## Install Ecliplse
