@@ -73,3 +73,160 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 * Remember that the three last profiles that are being disabled is just to save
   compilation time and not mandatory. However, to develop using MySQL you have
   to set at least the first two: ``dev`` and ``mysql``.
+
+***
+# How To Start Development With Eclipse
+
+***
+
+Download LibrePlan source code
+
+You need to download LibrePlan_ source code to start hacking on it. You have two
+options:
+
+a) Clone Git repository (recommended):
+
+    `$ git clone git://github.com/Igalia/libreplan.git`
+
+b) Download last version source code:
+
+    `$ wget http://downloads.sourceforge.net/project/libreplan/LibrePlan/libreplan_1.2.0.tar.gz`
+    `$ tar -xzvf libreplan_1.2.0.tar.gz`
+
+You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Compilation-requirements) to check that you have installed all the requirements.
+
+***
+
+## Download Eclipse Java EE
+
+* Go to download Eclipse [page](http://www.eclipse.org/downloads/)
+
+* Download Eclipse IDE for `Java EE Developers` for your architecture
+
+***
+
+## Install Ecliplse
+
+
+* Go to ``/opt/`` (or any other folder when you want to install Eclipse): `# cd /opt/`
+
+* Uncompress downloaded file and set proper permissions:
+
+  `# tar -xzvf ~/Downloads/eclipse-jee-indigo-SR1-linux-gtk-x86_64.tar.gz`                   
+  `# chown -R root:root eclipse/`                  
+
+* Add symbolic link to launch Eclipse:
+
+  `# cd /usr/local/bin/`         
+  `# ln -s /opt/eclipse/eclipse`                      
+
+
+***
+
+## Install Eclipse Maven plugin (m2e)
+
+* Run Eclipse: `$ eclipse`
+
+* Choose your workspace folder (or accept the default one) and mark to don't ask
+  about it again
+
+* Go to `Help` -> `Install New Software...`
+
+* Click in option `Add` and set the following values and click `Ok`:
+
+  * Name: `m2e`
+  * Location: `http://download.eclipse.org/technology/m2e/releases/`
+
+* Click `Next` to install plugin
+
+* Accept license agreements and click `Finish`
+
+* Restart Eclipse once plugin installation has finished
+
+***
+
+## Import LibrePlan project
+
+* Go to `File` -> `Import`
+
+* Select as import source `Maven` -> `Exising Maven Projects` and click `Next`
+
+* Set as `Root Directory` the path where you downloaded LibrePlan source code
+
+* Then mark all projects and click `Finish`
+
+* It is recommended to close ``libreplan`` project (right click over the project
+  and choose `Close`)
+
+***
+
+## Configure project to run
+
+* Go to `Run` -> `Run Configurations...`
+
+* Create a new `Maven Build` called `New_configuration`
+
+* Change the following values:
+
+  * Name: `LibrePlan`
+  * Base directory: Choose ``libreplan-webapp`` folder in your workspace
+  * Goals: ``jetty:stop jetty:run``
+  * Profiles (optional): ``-userguide,-reports,-i18n`` (to disable userguide,
+    reports and i18n profiles to save compilation time as they are not
+    mandatory to run LibrePlan)
+  * Mark the following checkboxes (recommended):
+
+    * Resolve Workspace artifacts
+    * Update Snapshots
+    * Skip Tests
+
+* Click `Run` and application will be available at http://localhost:8080/libreplan-webapp/
+
+***
+
+## Configure Maven profiles
+
+* For each opened project in the *Project Explorer* (``ganttzk``,
+  ``libreplan-business``, ``libreplan-webapp``) configure Maven profiles to save
+  compilation time (this is not mandatory):
+
+  * Right click over the project and go to `Properties`
+
+  * Look for `Maven` and set `Active Maven Profiles`:
+    ``-userguide,-reports,-i18n``
+
+***
+
+## Configure Eclipse to follow coding style guidelines
+
+* Go to `Window` -> `Preferences`
+
+* Look for the different options to use always spaces instead of tabs and use 4
+  spaces size for indentation
+
+* Create new profile to follow the coding style guidelines
+
+* Configure `Save Actions` marking the following options:
+
+  * Perform the selected actions on save
+  * Format source code
+  * Format edited lines
+  * Organize imports
+
+
+***
+
+Develop LibrePlan in Eclipse using MySQL
+
+* This tutorial works properly with PostgreSQL, but if you want to develop
+  LibrePlan using MySQL you have to do 2 small changes:
+
+  * In section `Configure project to run`_ you have to set the *Profiles* to:
+    ``dev,mysql,-userguide,-reports,-i18n``
+
+  * In section `Configure Maven profiles`_ you have to set *Active Maven
+    Profiles* to: ``dev,mysql,-userguide,-reports,-i18n``
+
+* Remember that the three last profiles that are being disabled is just to save
+  compilation time and not mandatory. However, to develop using MySQL you have
+  to set at least the first two: ``dev`` and ``mysql``.
