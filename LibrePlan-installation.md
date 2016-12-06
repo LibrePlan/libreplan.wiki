@@ -14,10 +14,9 @@ There are Ubuntu PPAs for different versions (Precise, Trusty, Utopic and Vivid)
 can find more info in the following URL: https://launchpad.net/~libreplan/+archive/ppa
 
 Instructions:
-
-    `$ sudo add-apt-repository ppa:libreplan/ppa`               
-    `$ sudo apt-get update`                         
-    `$ sudo apt-get install libreplan`      
+`$ sudo add-apt-repository ppa:libreplan/ppa`               
+`$ sudo apt-get update`                         
+`$ sudo apt-get install libreplan`      
                  
 TIP: If you do not have `add-apt-repository` command, you will need to install
   `software-properties-common` package before running the previous commands.
