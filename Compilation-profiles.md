@@ -11,7 +11,7 @@ profiles defined in `pom.xml` of business and webapp modules).
 
 * *prod* - Production environment
 
-  Unlike *dev* it uses database ``libreplanprod`` and `libreplanprodtest``.
+  Unlike *dev* it uses database ``libreplan`` and `libreplantest``.
 
   It is needed to use it in combination with *postgresql* or *mysql* profiles.
 
