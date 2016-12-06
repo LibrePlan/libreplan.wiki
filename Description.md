@@ -95,15 +95,12 @@
 
 See [this link](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-installation) for installation instructions.
 
-See [this link](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-compilation) and [this link](https://github.com/LibrePlan/libreplan/wiki/Compilation-requirements) file for compilation requirements and instructions.
+See [this link](https://github.com/LibrePlan/libreplan/wiki/Compilation-requirements) and [this link](https://github.com/LibrePlan/libreplan/wiki/LibrePlan-compilation)file for compilation requirements and instructions.
 
 
 ***
 
 ## Availability
-
-The cutting-edge version of this project is always available from the Git
-repository at https://github.com/LibrePlan/libreplan
 
 Released versions are available at
 http://sourceforge.net/projects/libreplan/files/
