@@ -1,4 +1,4 @@
-LibrePlan Team
+### LibrePlan Team
 
 * Jeroen Baten <jeroen@libreplan-enterprise.com>
 * Edwin Zuijdendorp <edwin@zuydendorp.nl>
@@ -9,7 +9,7 @@ LibrePlan Team
 
 ***
 
-Previous Team Members
+### Previous Team Members
 
 * Jacobo Aragunde Pérez <jaragunde@igalia.com>
 * Xavier Castaño García <xcastanho@igalia.com>
@@ -31,7 +31,7 @@ Previous Team Members
 
 ***
 
-Translators
+### Translators
 
 * [ca] Daniel Díaz Sañudo <gurnan@gmail.com>
 * [cs] Zbyněk Schwarz <zbynek.schwarz@gmail.com>
@@ -61,7 +61,7 @@ Translators
 
 ***
 
-Contributors
+### Contributors
 
 * Eloy Calatayud <ecalatayud@wirelessgalicia.com>
 * Sergio Carracedo <cto@opsou.com>
