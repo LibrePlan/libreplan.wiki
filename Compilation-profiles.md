@@ -107,15 +107,15 @@ Maven properties have a default value, but you can change it using the parameter
 ``-D`` for Maven command to set the value of each option you want to modify. For
 example:
 
-* Set *default.passwordsControl* to ``false``:
+* Set `default.passwordsControl` to ``false``:
 
     `mvn -Ddefault.passwordsControl=false clean install`
 
-* Set *default.passwordsControl* and *default.exampleUsersDisabled* to false:
+* Set `default.passwordsControl` and `default.exampleUsersDisabled` to `false`:
 
     `mvn -Ddefault.passwordsControl=false -Ddefault.exampleUsersDisabled=false clean install`
 
-* Set *default.emailSendingEnabled* to false:
+* Set `default.emailSendingEnabled` to `false`:
 
     `mvn -Ddefault.emailSendingEnabled=false clean install`
 
