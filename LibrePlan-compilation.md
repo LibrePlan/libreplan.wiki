@@ -36,7 +36,6 @@ python-docutils make gettext cutycapt`
 
 ***
 ## Fedora
-***
 
 * Install requirements:
 
@@ -97,7 +96,6 @@ WARNING: These steps are only for Fedora 16 and below:
 
 ***
 ## openSUSE
-***
 
 * Install requirements:
 
@@ -159,7 +157,6 @@ WARNING: These steps are only for Fedora 16 and below:
 
 ***
 ## Microsoft Windows
-***
 
 * Download and install latest Java Development Kit 8uXX (JDK8uXX):
 
@@ -263,13 +260,11 @@ Open GitBash `git clone https://github.com/LibrePlan/libreplan.git`
 
 ***
 # CutyCapt compilation
-***
 
 Like CutyCapt is not packaged for all distributions here are the instructions.
 
 ***
 ### Ubuntu/Debian
-***
 
 * Install requirements:
 
@@ -299,7 +294,6 @@ If it doesn't work. Try to do it
 
 ***
 ### Fedora
-***
 
 * Install requirements:
 
@@ -321,7 +315,6 @@ If it doesn't work. Try to do it
 
 ***
 ## openSUSE
-***
 
 * Install requirements:
 
@@ -343,7 +336,6 @@ If it doesn't work. Try to do it
 
 ***
 ## LibrePlan documentation generation
-***
 
 In the doc/src folder you'll find several types of documentation
 available: technical documentation, user manual, some training documentation and training exercises.
@@ -351,9 +343,8 @@ This documentation is available in several languages.
 
 The supported outputs are HTML and PDF.
 
-### Debian/Ubuntu
-
 ***
+### Debian/Ubuntu
 
 * Install requirements if generating HTML:
 
