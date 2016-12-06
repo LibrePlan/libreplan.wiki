@@ -140,7 +140,7 @@ Debian/Ubuntu
 
 * Install requirements:
 
-    `# apt-get install openjdk-7-jre postgresql postgresql-client tomcat7 libpg-java cutycapt xvfb`
+    `# apt-get install openjdk-8-jre postgresql postgresql-client tomcat8 libpg-java cutycapt xvfb`
 
 * Connect to database:
 
@@ -227,7 +227,7 @@ WARNING: If you have problems with printing support review the last section [Fix
 
 * Install requirements:
 
-    `# zypper install java-1_8_0-openjdk postgresql-server postgresql tomcat7 xorg-x11-server`
+    `# zypper install java-1_8_0-openjdk postgresql-server postgresql tomcat8 xorg-x11-server`
 
 * JDBC Driver manual installation:
 
@@ -278,9 +278,9 @@ your log files something like that: `JDBCExceptionReporter  - ERROR: permission 
 
     `$ wget -O libreplan.war http://downloads.sourceforge.net/project/libreplan/LibrePlan/libreplan_1.4.1.war`
 
-* Create a new file ``/etc/tomcat7/Catalina/localhost/libreplan.xml`` (file
+* Create a new file ``/etc/tomcat8/Catalina/localhost/libreplan.xml`` (file
   name has to match with ``.war`` name) with database configuration for
-  Tomcat 7:
+  Tomcat 8:
 
     `<?xml version="1.0" encoding="UTF-8"?>`          
     `<Context antiJARLocking="true" path="">`                    
@@ -292,17 +292,17 @@ your log files something like that: `JDBCExceptionReporter  - ERROR: permission 
             `url="jdbc:postgresql://localhost/libreplan" />`                        
     `</Context>`                        
 
-* Add link to Java JDBC driver for PostgreSQL in Tomcat7 libraries directory:
+* Add link to Java JDBC driver for PostgreSQL in Tomcat8 libraries directory:
 
-    `# ln -s /usr/share/java/postgresql-jdbc4.jar /usr/share/tomcat7/lib/`
+    `# ln -s /usr/share/java/postgresql-jdbc4.jar /usr/share/tomcat8/lib/`
 
-* Copy war to Tomcat 7 web applications directory:
+* Copy war to Tomcat 8 web applications directory:
 
-    `# cp libreplan.war /srv/tomcat7/webapps/`
+    `# cp libreplan.war /srv/tomcat8/webapps/`
 
-* Restart Tomcat 7:
+* Restart Tomcat 8:
 
-    `# /etc/init.d/tomcat7 restart`
+    `# /etc/init.d/tomcat8 restart`
 
 * Go to http://localhost:8080/libreplan/
 
