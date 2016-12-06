@@ -19,8 +19,10 @@ Instructions:
     `$ sudo apt-get update`                         
     `$ sudo apt-get install libreplan`      
                  
-TIP: 
-
-If you do not have `add-apt-repository` command, you will need to install
+TIP: If you do not have `add-apt-repository` command, you will need to install
   `software-properties-common` package before running the previous commands.
   You can do it with the following line: `sudo apt-get install software-properties-common`
+
+WARNING: If you have memory problems review the section "Fix memory errors"
+
+
