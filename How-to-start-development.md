@@ -22,7 +22,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 * Select Import Project
 
-* Select directory with source code of Libreplan (e.g.`C/Users/PC-User/IdeaProjects/libreplan`)
+* Select directory with source code of Libreplan (e.g.`C:/Users/PC-User/IdeaProjects/libreplan`)
 
 * Select `Import project from external model` > `Maven` and click `Next`
 
@@ -32,7 +32,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 * Then leave all by default
 
-* Then choose your JDK(SDK), 1.7 strongly preferred
+* Then choose your JDK(SDK), 1.8 strongly preferred
 
 * Then define project name or leave default name
 
@@ -58,7 +58,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 >In `Before launch` section choose `+` and add `Build Artifact` (war file)
 
->Click `Run` and application will be available at http://localhost:8080/libreplan-webapp/
+>Click `Run` and application will be available at http://localhost:8080/
 
 ***
 
@@ -81,7 +81,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 Download LibrePlan source code
 
-You need to download LibrePlan_ source code to start hacking on it. You have two
+You need to download LibrePlan source code to start hacking on it. You have two
 options:
 
 a) Clone Git repository (recommended):
@@ -190,7 +190,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
     ![Configure how to run LibrePlan in Eclipse](https://github.com/LibrePlan/libreplan/blob/master/doc/src/technical/img/libreplan-run-configurations.png?raw=true)
 
-* Click `Run` and application will be available at http://localhost:8080/libreplan-webapp/
+* Click `Run` and application will be available at http://localhost:8080/
 
 ***
 
