@@ -9,4 +9,4 @@ A list of important links:
 
 
 ***
-Technologies stack: Java, Spring, Maven, Hibernate, MySQL, PostgreSQL, JUnit, Liquibase, ZK framework, JasperReports, Log4j,Jetty, Tomcat, HTML, CSS.
+Technologies stack: Java, Spring, Maven, Hibernate, MySQL, PostgreSQL, JUnit, Liquibase, ZK framework, JasperReports, Log4j, Jetty, Tomcat, HTML, CSS.
