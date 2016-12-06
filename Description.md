@@ -156,4 +156,4 @@ Authors
 
 This project was initially sponsored by [Fundación para o Fomento da Calidade Industrial e o Desenvolvemento Tecnolóxico de Galicia](http://gain.xunta.gal/).
 
-Please see ``AUTHORS`` file for more information about the authors.
+Please see [this section](https://github.com/LibrePlan/libreplan/wiki/Authors) for more information about the authors.
