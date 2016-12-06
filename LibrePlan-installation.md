@@ -23,6 +23,29 @@ TIP: If you do not have `add-apt-repository` command, you will need to install
   `software-properties-common` package before running the previous commands.
   You can do it with the following line: `sudo apt-get install software-properties-common`
 
-WARNING: If you have memory problems review the section "Fix memory errors"
+WARNING: If you have memory problems review the section `Fix memory errors`
 
+***
+## Debian packages
 
+There are Debian packages for Wheezy and Jessie (i386 and amd64), you can download them
+from: http://sourceforge.net/projects/libreplan/files/LibrePlan/
+
+Instructions:
+
+* Download the package:
+
+    `$ wget http://downloads.sourceforge.net/project/libreplan/LibrePlan/libreplan_1.4.1-1_amd64.deb`
+
+* Install package:
+
+    `# dpkg -i libreplan_1.4.1-1_amd64.deb`
+
+* Install dependencies:
+
+    `# apt-get install -f`
+
+WARNING: If you have problems with printing support review the section `Fix
+printing in Debian Squeeze`.
+
+WARNING: If you have memory problems review the section `Fix memory errors`.
