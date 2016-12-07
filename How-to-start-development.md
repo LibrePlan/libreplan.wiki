@@ -64,8 +64,7 @@ You should review [this section](https://github.com/LibrePlan/libreplan/wiki/Com
 
 ## Develop LibrePlan in Intellij IDEA using MySQL
 
-* This tutorial works properly with PostgreSQL, but if you want to develop
-  LibrePlan using MySQL you have to do 2 small changes:
+* The main development focus is on PostgreSQL and this tutorial focusses on PostgreSQL, but if you want to develop LibrePlan using MySQL you have to do 2 small changes:
 
   * In section `Configure project to run`_ you have to set the *Profiles* to:
     ``dev mysql -userguide -reports -i18n``
