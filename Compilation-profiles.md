@@ -130,9 +130,12 @@ pushing a patch.
   `mvn -DskipTests clean install`
 
 ***
-## MySQL
+## MySQL Database
 
-Strongly preferred to use 5.6+ version
+Note: The default LibrePlan database used is PostgreSQL. This is also the main focus of development.
+If you insist on using MySQL that is possible, but again, it is not the main focus of development.
+
+Strongly preferred to use 5.6+ version.
 
 For MySQL users here are specific instructions.
 
