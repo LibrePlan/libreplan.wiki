@@ -9,7 +9,7 @@
 * *JDK 8* - Java Development Kit
 
   Project depends on Java 8 and JDK is needed in order to compile it.
-  JDK version also depends on branch you are working on. Branches 1.5 and 1.4 require JDK 7.
+  JDK version also depends on branch you are working on. Branches 1.4 and 1.5 require JDK 7.
 
 * *PostgreSQL* - Object-relational SQL database
 
