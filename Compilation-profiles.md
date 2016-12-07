@@ -6,7 +6,7 @@ profiles defined in `pom.xml` of business and webapp modules).
 
 * *dev* - Development environment (default)
 
-  It uses databases ``libreplandev`` and ``libreplandevtest``.
+  It uses databases `libreplandev` and `libreplandevtest`.
 
 * *prod* - Production environment
 
