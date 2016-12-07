@@ -4,8 +4,8 @@ This is a comprehensive guide about how to do essential things inside the projec
 
 A list of important links:
 - [LibrePlan wiki](http://wiki.libreplan.org/)
-- [Official site ](http://www.libreplan.com)
-- [LibrePlan enterprise](https://www.libreplan-enterprise.com/)
+- [Official project site ](http://www.libreplan.org)
+- [LibrePlan Enterprise Commercial Services](https://www.libreplan-enterprise.com/)
 
 ***
 
