@@ -100,6 +100,13 @@ some small bits in the project.
   This option is set to ``false`` if you are using the development profile (the
   default one).
 
+* *default.deleteAllProjectsButtonDisabled* - Disable "Delete all projects" button (``true`` by default)
+
+  If true, "Delete all projects" button is disabled and you don't see it.
+
+  This option is set to `false` if you are using the development profile (the
+  default one). 
+
 ***
 ## How to set compilation options
 
