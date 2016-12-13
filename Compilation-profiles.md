@@ -119,6 +119,10 @@ example:
 
     `mvn -Ddefault.emailSendingEnabled=false clean install`
 
+* Set `default.deleteAllProjectsButtonDisabled` to `false`:
+
+    `mvn -Ddefault.deleteAllProjectsButtonDisabled=false clean install`
+
 ***
 ## Tests
 
