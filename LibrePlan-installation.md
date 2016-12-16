@@ -312,6 +312,12 @@ your log files something like that: `JDBCExceptionReporter  - ERROR: permission 
 
 * Download and install latest Java Runtime Environment 8uXX (JRE8uXX): [link](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 
+* Download and install latest Gettext runtime [here](https://mlocati.github.io/articles/gettext-iconv-windows.html)
+
+* Create environment variable for Gettext runtime: name - `GETTEXT_HOME` , value - Gettext installed directory (for example: `C:\Program Files\gettext-iconv`)
+
+* Add `GETTEXT_HOME` to `Path` variable by adding `%GETTEXT_HOME%\bin` to `Path`
+
 * Download and install latest PostgreSQL database: [link](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 
 * Download and install Apache Tomcat 8: [link](https://tomcat.apache.org/download-80.cgi)
