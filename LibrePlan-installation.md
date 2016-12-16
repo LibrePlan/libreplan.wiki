@@ -314,9 +314,7 @@ your log files something like that: `JDBCExceptionReporter  - ERROR: permission 
 
 * Download and install latest Gettext runtime: [link](https://mlocati.github.io/articles/gettext-iconv-windows.html)
 
-* Create environment variable for Gettext runtime: name - `GETTEXT_HOME` , value - Gettext installed directory (for example: `C:\Program Files\gettext-iconv`)
-
-* Add `GETTEXT_HOME` to `Path` variable by adding `%GETTEXT_HOME%\bin` to `Path`
+* Add Gettext_installed_direcorty\bin (for example `C:\Program Files\gettext-iconv\bin`) to `Path` variable
 
 * Download and install latest PostgreSQL database: [link](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 
