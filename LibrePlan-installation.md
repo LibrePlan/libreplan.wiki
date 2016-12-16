@@ -136,7 +136,7 @@ WARNING: If you have memory problems review the section [Fix memory errors](http
 
 ***
 
-Debian/Ubuntu
+## Debian/Ubuntu
 
 * Install requirements:
 
