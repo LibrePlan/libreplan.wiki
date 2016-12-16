@@ -312,7 +312,7 @@ your log files something like that: `JDBCExceptionReporter  - ERROR: permission 
 
 * Download and install latest Java Runtime Environment 8uXX (JRE8uXX): [link](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 
-* Download and install latest Gettext runtime [here](https://mlocati.github.io/articles/gettext-iconv-windows.html)
+* Download and install latest Gettext runtime: [link](https://mlocati.github.io/articles/gettext-iconv-windows.html)
 
 * Create environment variable for Gettext runtime: name - `GETTEXT_HOME` , value - Gettext installed directory (for example: `C:\Program Files\gettext-iconv`)
 
