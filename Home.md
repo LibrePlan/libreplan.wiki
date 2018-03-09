@@ -5,7 +5,7 @@ This is a comprehensive guide about how to do essential things inside the projec
 A list of important links:
 - [Official project site ](http://www.libreplan.org)
 - [LibrePlan Enterprise Commercial Services](https://www.libreplan-enterprise.com/)
-- [Archived contents of original LibrePlan Twiki site](https://github.com/LibrePlan/twiki2github/wiki/All_Twiki_Pages)
+- [Archived contents of original LibrePlan Twiki site (in Twiki2GitHub repo)](https://github.com/LibrePlan/twiki2github/wiki/All_Twiki_Pages)
 
 ***
 
