@@ -10,17 +10,17 @@ A list of important links:
 ***
 
 ## Description
-LibrePlan is a free software web application for project management,
+LibrePlan is an open source web application for project management,
 monitoring and control.
 
-LibrePlan is a collaborative tool to plan, monitor and control projects and
-has a rich web interface which provides a desktop alike user experience. All the
-team members can take part in the planning and this makes possible to have a
+LibrePlan is a collaborative tool to plan, monitor and control projects. It
+has a rich web interface which provides a desktop-like user experience. All the
+team members can take part in the planning and this makes it possible to have a
 real-time planning.
 
-It was designed thinking on a scenario where multiple projects and resources
-interact to carry out the work inside a company. Besides, it makes possible
-the communication with other company tools providing a wide set of web
+It was designed thinking off a scenario where multiple projects and resources
+interact to carry out the work inside a company. Besides, it makes it possible
+to communicate with other company tools providing a wide set of web
 services to import and export data.
 
 
