@@ -19,6 +19,7 @@ If the option is enabled in the settings we send this string every time at start
 
 Below you see an example of the message that LibrePlan sends back to the development team.
 
+``` 
 {"json-version":3, 
 "id":"657377c1341568d2c624f02490badd0b", 
 "version":"1.4.2", 
@@ -31,3 +32,4 @@ Below you see an example of the message that LibrePlan sends back to the develop
 "materials":2, 
 "assigned-quality-forms":0, 
 "oldestDate":"2017-03-01T13:04:41.833Z"}
+```
