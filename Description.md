@@ -110,18 +110,17 @@ http://sourceforge.net/projects/libreplan/files/
 ## Webpage
 
 You can find more information about LibrePlan at
-http://www.libreplan.org/home/
+https://www.libreplan.dev/
 
 For information related with LibrePlan development you can visit the wiki at
-http://wiki.libreplan.org/twiki/bin/view/LibrePlan
+https://github.com/LibrePlan/libreplan/wiki/
 
 
 ***
 
 ## Reporting bugs
 
-Please use the bug tracker to report bugs at http://bugs.libreplan.org/
-
+Please use the bug tracker to report bugs at https://github.com/LibrePlan/libreplan/issues
 
 ***
 
